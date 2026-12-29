@@ -1,9 +1,9 @@
 module github.com/open-telemetry/opentelemetry-collector-contrib/internal/otelarrow
 
-go 1.24.0
+go 1.25
 
 require (
-	github.com/klauspost/compress v1.18.1
+	github.com/klauspost/compress v1.20.2
 	github.com/open-telemetry/opentelemetry-collector-contrib/exporter/otelarrowexporter v0.140.1
 	github.com/open-telemetry/opentelemetry-collector-contrib/receiver/otelarrowreceiver v0.140.1
 	github.com/open-telemetry/otel-arrow/go v0.45.0

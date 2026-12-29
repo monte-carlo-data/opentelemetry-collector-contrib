@@ -1,11 +1,11 @@
 module github.com/open-telemetry/opentelemetry-collector-contrib/exporter/sapmexporter
 
-go 1.24.0
+go 1.25
 
 require (
 	github.com/cenkalti/backoff/v5 v5.0.3
 	github.com/jaegertracing/jaeger-idl v0.6.0
-	github.com/klauspost/compress v1.18.1
+	github.com/klauspost/compress v1.20.2
 	github.com/open-telemetry/opentelemetry-collector-contrib/internal/splunk v0.140.1
 	github.com/open-telemetry/opentelemetry-collector-contrib/pkg/batchperresourceattr v0.140.1
 	github.com/open-telemetry/opentelemetry-collector-contrib/pkg/translator/jaeger v0.140.1
